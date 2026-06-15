@@ -1,0 +1,175 @@
+:root {
+
+    --naranja: #CB5B18;
+    --amarillo: #FCBE0E;
+    --marron: #683E15;
+
+    --beige: #F5E6D8;
+    --arena: #FCC974;
+    --cafe: #A57249;
+
+    --gris-claro: #F8F6F3;
+    --blanco: #FFFFFF;
+    --texto: #222222;
+
+}.hero-nosotros{
+    background:
+    linear-gradient(
+        135deg,
+        #FFF8E8 0%,
+        #F5E6D8 100%
+    );
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+
+    padding: 6rem 8%;
+}
+
+.hero-nosotros-texto{
+    max-width: 550px;
+}
+
+.breadcrumb{
+    font-size: .95rem;
+    color: var(--cafe);
+    margin-bottom: 1rem;
+}
+
+.hero-nosotros h1{
+    font-size: 4rem;
+    color: var(--marron);
+    margin-bottom: 1.5rem;
+}
+
+.hero-nosotros p{
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.frase{
+    font-weight: 700;
+    color: var(--naranja);
+}
+
+.hero-nosotros-imagen img{
+    width: 100%;
+    border-radius: 25px;
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.12);
+}
+
+.bloque-nosotros{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    padding: 6rem 8%;
+}
+
+.bloque-nosotros:nth-child(even){
+    background: white;
+}
+
+.bloque-nosotros:nth-child(odd){
+    background: #F8F6F3;
+}
+
+.bloque-nosotros figure img{
+    width: 100%;
+    border-radius: 25px;
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+}
+
+.bloque-nosotros article{
+    max-width: 550px;
+}
+
+.subtitulo-nosotros{
+    color: var(--naranja);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: .8rem;
+}
+
+.bloque-nosotros h2{
+    font-size: 3rem;
+    color: var(--marron);
+    margin-bottom: 1.5rem;
+}
+
+.bloque-nosotros p{
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.inverso figure{
+    order: 2;
+}
+
+.inverso article{
+    order: 1;
+}
+
+.bloque-nosotros figure{
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+.bloque-nosotros img{
+    transition: .5s;
+}
+
+.bloque-nosotros figure:hover img{
+    transform: scale(1.05);
+}
+
+@media (max-width: 992px){
+
+    .hero-nosotros{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-nosotros-texto{
+        max-width: 100%;
+    }
+
+    .bloque-nosotros{
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .inverso figure,
+    .inverso article{
+        order: initial;
+    }
+
+    .bloque-nosotros article{
+        max-width: 100%;
+    }
+
+    .bloque-nosotros h2{
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px){
+
+    .hero-nosotros h1{
+        font-size: 2.8rem;
+    }
+
+    .bloque-nosotros h2{
+        font-size: 2rem;
+    }
+
+    .hero-nosotros,
+    .bloque-nosotros{
+        padding: 4rem 8%;
+    }
+}
